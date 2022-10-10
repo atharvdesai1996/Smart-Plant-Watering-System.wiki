@@ -12,3 +12,5 @@
 
 ### Download git ignore file
 1. Visit website for git ignore file https://www.toptal.com/developers/gitignore
+
+## To factory reset MSP432: https://e2e.ti.com/support/microcontrollers/msp-low-power-microcontrollers-group/msp430/f/msp-low-power-microcontroller-forum/508198/msp432-error-factory-reset#:~:text=Perform%20Factory%20Reset.,debugging%20the%20blink%20LED%20example).
