@@ -6,6 +6,7 @@
 ### Steps to download FreeRtos library
 1. Visit https://www.freertos.org/a00104.html and download latest version FreeRTOS 202112.00
 2. Extract folder in your local directory
+3. For FreeRtos Info - https://www.freertos.org/
 
 ### Step to open project in CCS
 1. Import CORTEX_M4F_MSP432_LaunchPad_IAR_CCS_Keil project in the CCS
