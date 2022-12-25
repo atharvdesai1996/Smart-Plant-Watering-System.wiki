@@ -16,3 +16,13 @@
 
 ## To factory reset MSP432:
  https://e2e.ti.com/support/microcontrollers/msp-low-power-microcontrollers-group/msp430/f/msp-low-power-microcontroller-forum/508198/msp432-error-factory-reset#:~:text=Perform%20Factory%20Reset.,debugging%20the%20blink%20LED%20example).
+
+## GitHub Challenges
+
+### GitHub SSH Permission denied issues
+Check list of ssh keys using- ls ~/.ssh/
+Add public key to github account using cat ~/.ssh/<file_name>.pub
+Add key to gi config using ssh-add ~/.ssh/<file_name>
+Try git clone <ssh_link>
+
+
