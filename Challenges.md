@@ -20,9 +20,9 @@
 ## GitHub Challenges
 
 ### GitHub SSH Permission denied issues
-Check list of ssh keys using- ls ~/.ssh/
-Add public key to github account using cat ~/.ssh/<file_name>.pub
-Add key to gi config using ssh-add ~/.ssh/<file_name>
-Try git clone <ssh_link>
+1. Check list of ssh keys using- ls ~/.ssh/
+2. Add public key to github account using cat ~/.ssh/<file_name>.pub
+3. Add key to gi config using ssh-add ~/.ssh/<file_name>
+4. Try git clone <ssh_link>
 
 
