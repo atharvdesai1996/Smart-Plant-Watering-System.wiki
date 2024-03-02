@@ -10,3 +10,7 @@
 * Calculating lux- https://www.vishay.com/docs/84323/designingveml7700.pdf
 3) https://usermanual.wiki/Pdf/MSP432DriverLibUsersGuideMSP432P4xx3210005.723232759/view - I2C API details
 
+
+Set up:-
+
+
